@@ -1,0 +1,450 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Playwrite+NZ+Basic:wght@100..400&family=Roboto+Slab:wght@100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+:root{
+    --base-clr : #323232;
+    --line-clr : #EEEEEE;
+    --seg-clr : #0D7377;
+    --bal-clr : #212121;
+}
+
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+html{
+    font-family: google san;
+    line-height: 1.5rem;
+}
+
+body{
+    background-color: var(--bal-clr);
+    min-height: 100vh;
+    min-height: 100dvh;
+    color: var(--line-clr);
+    display: grid;
+    grid-template-columns: 200px 1fr;
+}
+
+.menu-btn{
+    display: none;
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    z-index: 1000;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--seg-clr);
+    color: var(--line-clr);
+    font-size: 20px;
+}
+
+/*navbar*/
+
+.navbar{
+    background-color: var(--base-clr);
+    text-align: center;
+}
+
+.navbar ul,li{
+    display: flex;
+    justify-content: center ;
+    flex-direction: column;
+}
+
+.navbar li a{
+    text-decoration: none;
+    color: var(--line-clr);
+}
+
+.navbar li:first-child{
+    padding: 30px 0px;
+    font-size: 22px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.navbar li:nth-child(2),
+.navbar li:nth-child(3),
+.navbar li:last-child{
+    padding: 10px;
+    font-size: 17px;
+}
+
+.active{
+    background-color: black;
+}
+
+/*header*/
+
+.header{
+    display: flex;
+    margin: 20px;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--seg-clr);
+    padding: 20px;
+    border: var(--base-clr) 2px solid;
+    border-radius: 5px;
+}
+
+.actions{
+    gap: 10px;
+}
+
+.actions input{
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+.actions button{
+    padding: 10px 20px;
+    border: var(--bal-clr) 2px solid;
+    border-radius: 5px;
+    background-color: var(--base-clr);
+    color: var(--line-clr);
+}
+
+.actions button:hover{
+    background-color: var(--line-clr);
+    color: var(--base-clr);
+}
+
+/*content*/
+.body{
+    display: flex;
+    margin: 30px;
+    justify-content: space-between;
+}
+
+.income,.expense,.balance{
+    background-color: var(--base-clr);
+    padding: 20px;
+    text-align: center;
+    border: green 2px solid;
+    border-radius: 5px;
+}
+
+.income h3,.expense h3,.balance h3{
+    font-size: 30px;
+    padding: 20px;
+}
+
+.income h2,.expense h2{
+    font-size: 25px;
+}
+
+/*popup*/
+
+.back{
+    background-color: rgba(0, 0, 0, 0.4);
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    top:0px;
+    display: none;
+}
+
+.popup-box{
+    background-color: var(--bal-clr);
+    border: var(--base-clr) 2px solid;
+    width: 30%;
+    position: relative;
+    top: 25%;
+    left: 35%;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.amount{
+    display: flex;
+    padding-bottom: 20px;
+    padding-top: 10px;
+    gap: 10px;
+    align-items: center;
+    font-size: 18px;
+}
+
+.amount input{
+    width: 50%;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-size: 15px;
+}
+
+.type{
+    display: flex;
+    gap: 10px;
+    padding-bottom: 20px;
+    align-items: center;
+    font-size: 18px;
+}
+
+.desc{
+    display: flex;
+    align-items: center;
+    padding-bottom: 20px;
+    gap: 10px;
+    font-size: 18px;
+}
+
+.desc textarea{
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    width: 70%;
+    font-size: 15px;
+}
+
+.buttons{
+    display: flex;
+    padding: 10px 10px;
+    justify-content: right;
+    gap: 10px;
+}
+
+.buttons button{
+    padding: 10px 20px;
+    border: none;
+    background-color: var(--seg-clr);
+    color: var(--line-clr);
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.buttons button:hover{
+    background-color: var(--line-clr);
+    color: var(--bal-clr);
+}
+
+.catogry{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.catogry select{
+    background-color: var(--base-clr);
+    color: var(--line-clr);
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+/*transaction*/
+
+.transaction{
+    background-color: var(--base-clr);
+    margin: 20px;
+    padding: 20px;
+    border: var(--line-clr) 2px solid;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.content h2{
+    padding-bottom: 10px;
+    font-size: 20px;
+}
+
+.content h3{
+    padding-bottom: 10px;
+    font-weight: 600;
+    font-size: 17px;
+}
+
+.content p{
+    font-size: 15px;
+}
+
+.transaction-buttons button{
+    background-color: var(--seg-clr);
+    color: var(--line-clr);
+    border: var(--bal-clr) 2px solid;
+    padding: 10px 20px;
+    border-radius: 5px;
+    
+}
+
+.extra{
+    background-color: var(--base-clr);
+    padding: 10px 20px;
+    margin: 20px ;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#filter{
+    background-color: var(--base-clr);
+    color: var(--line-clr);
+    border: none;
+}
+
+.Catogry{
+    background-color: var(--base-clr);
+    color: var(--line-clr);
+    border: none;
+}
+
+@media (max-width: 768px){
+
+    body{
+        grid-template-columns: 1fr;
+        grid-template-rows: 100px;
+    }
+    
+    .navbar{
+        width: 100%;
+    }
+
+    .navbar ul{
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        padding: 10px;
+        justify-content: space-around;
+    }
+
+    .navbar li:first-child{
+        align-items: center;
+        justify-content: left;
+    }
+
+    .header{
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+
+    .actions{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .actions input,
+    .actions button{
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .body{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .income,
+    .expense,
+    .balance{
+        width: auto;
+    }
+
+    .extra{
+        flex-direction: row;
+        gap: 15px;
+        align-items: stretch;
+    }
+
+    .transaction{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .transaction-buttons{
+        width: 100%;
+        display: flex;
+        gap: 10px;
+    }
+
+    .transaction-buttons button{
+        flex: 1;
+    }
+
+    .popup-box{
+        width: 85%;
+        left: 50%;
+        transform: translateX(-50%);
+        top: 15%;
+    }
+}
+
+@media (max-width: 480px){
+
+    body{
+        flex-direction: column;
+    }
+
+    .navbar{
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .navbar ul{
+        flex-direction: row;
+        justify-content: space-evenly;
+        flex-wrap: wrap;
+    }
+    
+
+    .header h1{
+        font-size: 28px;
+    }
+
+    .header p{
+        font-size: 16px;
+    }
+
+    .actions{
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+    }
+
+    .actions input,
+    .actions button{
+        width: 100%;
+    }
+
+    .extra div{
+        width: 100%;
+    }
+
+    .extra select{
+        width: 100%;
+    }
+
+    .content h2{
+        font-size: 22px;
+    }
+
+    .content h3{
+        font-size: 18px;
+    }
+
+    .transaction{
+        padding: 15px;
+    }
+
+    .popup-box{
+        width: 80%;
+        padding: 20px;
+    }
+
+    .buttons{
+        flex-direction: column;
+    }
+
+    .buttons button{
+        width: 100%;
+    }
+}

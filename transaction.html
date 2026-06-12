@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="transaction.js" defer></script>
+</head>
+<body>
+    
+    <nav class="navbar">
+        <ul>
+            <li>
+                <span>Expense Tracker</span>
+            </li>
+            <li>
+                <a href="index.html">
+                    <span>Dashboard</span>
+                </a>
+            </li>
+            <li class="active">
+                <a href="">
+                    <span>Transaction</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+    <div>
+        <div class="header">
+            <div class="content">
+                <h1>Transaction</h1>
+                <p>Track your daily expenses here.</p>
+            </div>
+            <div class="actions">
+                <input type="text" placeholder="Search">
+                <button>Add</button>
+            </div>
+        </div>
+        <div class="extra">
+            <div>
+                <label for="filter">Type: </label>
+                <select name="filter" id="filter" onchange="filter()">
+                <option value="All">All</option>
+                <option value="Income">Income</option>
+                <option value="Expense">Expense</option>
+            </select>
+            </div>
+            <div>
+                <label for="catogry">Catogry: </label>
+                <select name="Catogry" class="Catogry" onchange="catogry()">
+                <option value="All">All</option>
+                <option value="Income">Income</option>
+                <option value="Food">Food</option>
+                <option value="Transportation">Transportation</option>
+                <option value="Shopping">Shopping</option>
+                <option value="Bills">Bills</option>
+                <option value="Entertainment">Entertainment</option>
+            </select>
+            </div>
+        </div>
+        <div class="transaction-container">
+        </div>
+    </div>
+    
+    <div class="back">
+        <div class="popup-box">
+            <div class="amount">
+                <label for="amount">Amount:</label>
+                <input type="number" placeholder="Enter the amount" name="amount">
+            </div>
+            <div class="type">
+                <label for="type">Enter the type:</label>
+                <div><input type="radio" value="Income" name="type" checked> Income</div>
+                <div><input type="radio" value="Expense" name="type"> Expense</div>
+            </div>
+            <div class="desc">
+                <label for="desc">Purpose:</label>
+                <textarea name="desc" id="desc" placeholder="Enter the purpose" rows="2"></textarea>
+            </div>
+            <div class="catogry">
+                <label for="catogry">Catogry: </label>
+                <select name="Catogry" id="Catogry">
+                    <option value="Income">Income</option>
+                    <option value="Food">Food</option>
+                    <option value="Transportation">Transportation</option>
+                    <option value="Shopping">Shopping</option>
+                    <option value="Bills">Bills</option>
+                    <option value="Entertainment">Entertainment</option>
+                </select>
+            </div>
+            <div class="buttons">
+                <button id="add">Add</button>
+                <button id="close">Close</button>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>
